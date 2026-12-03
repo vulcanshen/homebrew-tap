@@ -5,20 +5,20 @@
 class Kbu < Formula
   desc "kbu: a Kubernetes TUI inspired by Lens IDE (terminu family)"
   homepage "https://github.com/vulcanshen/kbu"
-  version "4.1.3"
+  version "4.1.4"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/vulcanshen/kbu/releases/download/v4.1.3/kbu_4.1.3_darwin_amd64.tar.gz"
-      sha256 "a518a52cfdeaf4fa839f643e951afd42203eaddab0aae15d3a5df26559c2d070"
+      url "https://github.com/vulcanshen/kbu/releases/download/v4.1.4/kbu_4.1.4_darwin_amd64.tar.gz"
+      sha256 "ba6902acab7755310fe421b21e48ffe02ac0d44ba555ea3b30fc2932b568a26d"
 
       define_method(:install) do
         bin.install "kbu"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/vulcanshen/kbu/releases/download/v4.1.3/kbu_4.1.3_darwin_arm64.tar.gz"
-      sha256 "feb09373ae0a569a48cb9016862825246268885eb7ccadd70a95dcf9f5598c92"
+      url "https://github.com/vulcanshen/kbu/releases/download/v4.1.4/kbu_4.1.4_darwin_arm64.tar.gz"
+      sha256 "444212189b4fe0974ac569741bc1d06f5deaff3d758efb0efebf6b5b642cef9a"
 
       define_method(:install) do
         bin.install "kbu"
@@ -28,15 +28,15 @@ class Kbu < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vulcanshen/kbu/releases/download/v4.1.3/kbu_4.1.3_linux_amd64.tar.gz"
-      sha256 "4e0e8466c9d99d057c5468b2688ddf0d85906e90ce00bfdfa67de4f00ca9992c"
+      url "https://github.com/vulcanshen/kbu/releases/download/v4.1.4/kbu_4.1.4_linux_amd64.tar.gz"
+      sha256 "8a11a4b64ce46bab6d016a4fba54e4687cd9512c1d43225b349caafabeb7d00e"
       define_method(:install) do
         bin.install "kbu"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vulcanshen/kbu/releases/download/v4.1.3/kbu_4.1.3_linux_arm64.tar.gz"
-      sha256 "0b2ebb960eddfa84ed2dff35932f8fb819802d04d3a5f791dc4139fc9cf6f44e"
+      url "https://github.com/vulcanshen/kbu/releases/download/v4.1.4/kbu_4.1.4_linux_arm64.tar.gz"
+      sha256 "45ded5c198e2dd590565fb1d8964b6953b0b496a9bff8a120996eb9ad2003333"
       define_method(:install) do
         bin.install "kbu"
       end
