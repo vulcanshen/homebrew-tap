@@ -5,20 +5,20 @@
 class Gittu < Formula
   desc "gittu: a git client for the terminal (terminu family)"
   homepage "https://github.com/vulcanshen/gittu"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/vulcanshen/gittu/releases/download/v0.2.0/gittu_0.2.0_darwin_amd64.tar.gz"
-      sha256 "a578fdef0526906f763dcc2b54ef19c922a971c7b9f0c70956839562a1a90075"
+      url "https://github.com/vulcanshen/gittu/releases/download/v0.3.0/gittu_0.3.0_darwin_amd64.tar.gz"
+      sha256 "4281ce42307ed062c4e90acdc5b4bb32ba344522f8d1500ba39a008e39f935fe"
 
       define_method(:install) do
         bin.install "gittu"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/vulcanshen/gittu/releases/download/v0.2.0/gittu_0.2.0_darwin_arm64.tar.gz"
-      sha256 "791837015dad69858f5c5cc071c686171b34fea4369d2d0dd6cb81770eb1602f"
+      url "https://github.com/vulcanshen/gittu/releases/download/v0.3.0/gittu_0.3.0_darwin_arm64.tar.gz"
+      sha256 "6e85bdba2fc70fd90eda8e9863872d0c8ca0555049c7133c10cd964ca4a6cfc0"
 
       define_method(:install) do
         bin.install "gittu"
@@ -28,15 +28,15 @@ class Gittu < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vulcanshen/gittu/releases/download/v0.2.0/gittu_0.2.0_linux_amd64.tar.gz"
-      sha256 "1453c4362a045cc22afbcb0b6ea2c211b1abe4b50e02a9236224a0f6c7a6392b"
+      url "https://github.com/vulcanshen/gittu/releases/download/v0.3.0/gittu_0.3.0_linux_amd64.tar.gz"
+      sha256 "8b9d9d827cc944309c609cf5b9368e02db0e9f3e8e418fff93dc4bebf5df3a81"
       define_method(:install) do
         bin.install "gittu"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vulcanshen/gittu/releases/download/v0.2.0/gittu_0.2.0_linux_arm64.tar.gz"
-      sha256 "b4a2c40dff986cdb3b139669c9f2a22c08ede6cfcca7a1ee4f7f91ad1c2b6d9a"
+      url "https://github.com/vulcanshen/gittu/releases/download/v0.3.0/gittu_0.3.0_linux_arm64.tar.gz"
+      sha256 "e587aa603981c5e4088bd592a59ba3be13374b284bf25bb897519f92adbb0be4"
       define_method(:install) do
         bin.install "gittu"
       end
