@@ -5,20 +5,20 @@
 class Tetru < Formula
   desc "tetru: a falling-block game for the terminal (terminu family)"
   homepage "https://github.com/vulcanshen/tetru"
-  version "0.3.2"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/vulcanshen/tetru/releases/download/v0.3.2/tetru_0.3.2_darwin_amd64.tar.gz"
-      sha256 "89b177c7f0e88a4772886e6bcd3b65cece4799bf43f1e2369af18bf868f1da25"
+      url "https://github.com/vulcanshen/tetru/releases/download/v0.4.0/tetru_0.4.0_darwin_amd64.tar.gz"
+      sha256 "07a38e2d4fbf86b700ace7d54a539d4b0246d912bbbd740a134052caf675bf5a"
 
       define_method(:install) do
         bin.install "tetru"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/vulcanshen/tetru/releases/download/v0.3.2/tetru_0.3.2_darwin_arm64.tar.gz"
-      sha256 "2c600dfed53be5561fe632e367867fd8ad54c7fc7b0c36de79d75a84999eaab8"
+      url "https://github.com/vulcanshen/tetru/releases/download/v0.4.0/tetru_0.4.0_darwin_arm64.tar.gz"
+      sha256 "0349dc23dba85208ee03a45c1a8f9833db4c300499cd9f7bebb281c5204cf328"
 
       define_method(:install) do
         bin.install "tetru"
@@ -28,15 +28,15 @@ class Tetru < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vulcanshen/tetru/releases/download/v0.3.2/tetru_0.3.2_linux_amd64.tar.gz"
-      sha256 "9c08da80a0417d8abb2e080b872c1358931ce7016fcaef6f87b26bb04a253a85"
+      url "https://github.com/vulcanshen/tetru/releases/download/v0.4.0/tetru_0.4.0_linux_amd64.tar.gz"
+      sha256 "d5042542ca25c94dfa9086b7e429282e297fa8dba6cf8571e6cc4da14bc4cdbd"
       define_method(:install) do
         bin.install "tetru"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vulcanshen/tetru/releases/download/v0.3.2/tetru_0.3.2_linux_arm64.tar.gz"
-      sha256 "a4cea871b1cc2b7d776fff5bc96336dca22bd9a99d7ae2027ed774db6b133f8b"
+      url "https://github.com/vulcanshen/tetru/releases/download/v0.4.0/tetru_0.4.0_linux_arm64.tar.gz"
+      sha256 "f6a58d4fe65237a547714a688047f67e9e35ed92d0a27754f63ebb93c9884e5d"
       define_method(:install) do
         bin.install "tetru"
       end
