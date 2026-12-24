@@ -1,6 +1,6 @@
 cask "catree" do
-  version "1.1.2"
-  sha256 "746ce90e3bf84c143088b413d35df7c6b3b20457b1005a36618fc20b39ce625f"
+  version "1.1.3"
+  sha256 "879d52b64a1379404e0dc1781f623d800a940df239252830e4b1c059c87d0798"
 
   url "https://github.com/vulcanshen/catree/releases/download/v#{version}/catree-macos-arm64.dmg"
   name "Catree"
