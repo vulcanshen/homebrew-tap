@@ -1,29 +1,29 @@
 # Written by the release workflow of bytedongle. Do not edit.
 class Bytedongle < Formula
-  desc "Two-way TCP between networks when only one side can connect"
+  desc "Two-way TCP and UDP between networks when only one side can connect"
   homepage "https://github.com/vulcanshen/bytedongle"
-  version "0.1.0"
+  version "0.2.0"
   license "GPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/vulcanshen/bytedongle/releases/download/v0.1.0/bytedongle-Darwin-arm64.tar.gz"
-      sha256 "12f75be85f1b4d0cb448402ebbc1c8a431eea3b2aedd3ccd566a24d6b5e58e7e"
+      url "https://github.com/vulcanshen/bytedongle/releases/download/v0.2.0/bytedongle-Darwin-arm64.tar.gz"
+      sha256 "c9d41e5bb3c1b3054575f132a8a4b398c1c60d0dac08b62c3e892a67128812bc"
     end
     on_intel do
-      url "https://github.com/vulcanshen/bytedongle/releases/download/v0.1.0/bytedongle-Darwin-x86_64.tar.gz"
-      sha256 "cf1a41abda25095e1ac57966c53259cc0bb948f10ab3cfa77f493ba6b864fcc2"
+      url "https://github.com/vulcanshen/bytedongle/releases/download/v0.2.0/bytedongle-Darwin-x86_64.tar.gz"
+      sha256 "9a3d638ab6b29453ddd5ab17283e9f8518c49a588876080247622641f04ef14a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/vulcanshen/bytedongle/releases/download/v0.1.0/bytedongle-Linux-aarch64.tar.gz"
-      sha256 "34a40f129b2ccea70d73effa713b99e7175ecffbcba38488051effa788792430"
+      url "https://github.com/vulcanshen/bytedongle/releases/download/v0.2.0/bytedongle-Linux-aarch64.tar.gz"
+      sha256 "11721e2df5e89b8f79cc030b568e4035e66baab0a12e297f2a732cdad054edb4"
     end
     on_intel do
-      url "https://github.com/vulcanshen/bytedongle/releases/download/v0.1.0/bytedongle-Linux-x86_64.tar.gz"
-      sha256 "b8d920bdfba0463697bf98f127fdf1d2e2720968c2427b0e4e7c0353e77ecab7"
+      url "https://github.com/vulcanshen/bytedongle/releases/download/v0.2.0/bytedongle-Linux-x86_64.tar.gz"
+      sha256 "ada59121084482647c0d02e9345b1e8807fb60f3b5961d550f65f038f44863fe"
     end
   end
 
